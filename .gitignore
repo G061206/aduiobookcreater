@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.npm-cache/
+.env
+.env.*
+!.env.example
+generated/
+data/*.json
+data/*.tmp
+vite.out.log
+vite.err.log
+api.out.log
+api.err.log

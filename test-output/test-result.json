@@ -1,0 +1,22 @@
+{
+  "verifiedDate": "2026-07-13",
+  "provider": "aliyun-bailian",
+  "model": "cosyvoice-v3.5-flash",
+  "voiceId": "cosyvoice-v3.5-flash-vd-narrator-48790e6eaf5546ca9105f36b30e3e1f2",
+  "createRequestId": "66fdf0ba-e7ef-97ef-8752-9033123e39a2",
+  "synthesisRequestId": "4f979757-a56c-96af-9c4a-00748e170ae3",
+  "billedCharacters": 66,
+  "audio": {
+    "path": "cosyvoice-v3.5-flash-test.wav",
+    "container": "RIFF/WAVE",
+    "sampleRate": 24000,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "durationSeconds": 12.78,
+    "bytes": 613484
+  },
+  "preview": {
+    "path": "narrator-preview.wav",
+    "bytes": 143856
+  }
+}
